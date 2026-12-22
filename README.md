@@ -79,6 +79,28 @@ Hasting in a roseman.
 
 lol  `¯\_(ツ)_/¯`. Not bad for a character-level model after 3 minutes of training on a GPU. Better results are quite likely obtainable by instead finetuning a pretrained GPT-2 model on this dataset (see finetuning section later).
 
+
+---
+
+## About this fork
+
+This repository is a **fork** of [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT), created by its original author, **Andrej Karpathy**. All credit for nanoGPT, its code and the original documentation above belongs to the original author and contributors. This fork is not the original project and does not claim authorship of it.
+
+- Original repository: https://github.com/karpathy/nanoGPT
+- This fork: https://github.com/omneix/nanoGPT
+- Forked by: Hary (Muhammad Ahmed Bilal, [@omneix](https://github.com/omneix)), founder of [Omneix](https://omneix.site)
+
+### Hary's improvement in this fork
+
+So far, Hary's improvement is documentation-only and is this section: clear fork attribution to Andrej Karpathy, a link back to the original repository, and a short study guide below so a reader can tell at a glance what is original work and what is Hary's. **No upstream code has been changed in this fork yet**, and no code improvement is claimed.
+
+Study guide added by Hary:
+
+1. Start with the original README above for installation and the Shakespeare quick start.
+2. Read `model.py` for the GPT model definition, then `train.py` for the training loop.
+3. Use `config/` examples to see how training settings change, and `sample.py` to generate text from a checkpoint.
+4. For anything beyond study, prefer the original repository and its newer related work linked above.
+
 **I only have a macbook** (or other cheap computer). No worries, we can still train a GPT but we want to dial things down a notch. I recommend getting the bleeding edge PyTorch nightly ([select it here](https://pytorch.org/get-started/locally/) when installing) as it is currently quite likely to make your code more efficient. But even without it, a simple train run could look as follows:
 
 ```sh
